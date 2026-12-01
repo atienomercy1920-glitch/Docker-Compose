@@ -87,12 +87,12 @@ Logs provide real-time records of what is going on in the application. We can ei
 ## Hidden Network
 
 Earlier, we establised that Docker automatically creates a network for communication between the two services. The containers can actually communicate with each other without knowing each other's addresses. Why?
-Both containers have their own IP addresses. When the website needs to communicate with MySQL, Docker's internal DNS resolves the service name `database` to the database container's actual IP address.
+Both containers have their own IP addresses, and  when the website needs to communicate with MySQL, Docker's internal DNS resolves the service name `database` to the database container's actual IP address.
 
 This simplifies application development because Docker manages networking and service discovery for us.
 
 ## Cleanup
-* `sudo docer compose stop` ; to stop both containers, which means they still exist and their details are still retained. We can restart them later if we need to.
+* `sudo docker compose stop` ; to stop both containers, which means they still exist and their details are still retained. We can restart them later if we need to.
 
 * `sudo docker compose ps -a`; to verify the successful stopping of the containers.
 
