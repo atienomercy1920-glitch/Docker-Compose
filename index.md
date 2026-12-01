@@ -12,7 +12,9 @@ It is a blueprint for a multi-container application in which the containers shar
 This is faster than running multiple run commands and also reduces human errors that we could make while typing out commands.
 
 Inside the file we have;
+
 **Service* that gives details on how we’ll build, configure and run each container of the application.
+
 **Environmental Variables* that are external settings like passwords passed/supplied to a container at startup so that we don’t hardcode sensitive or changeable details inside the app. This secures our data and also allows for flexibility of the app to run anywhere without rewriting code.
 
 We shall explore Docker compose in the follwoing steps;
