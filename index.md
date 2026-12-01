@@ -77,7 +77,7 @@ Logs provide real-time records of what is going on in the application. We can ei
 
 `docker compose logs database`
 
-![log2](logsdb.png)
+![log2](logdb.png)
 
 ## Hidden Network
 
