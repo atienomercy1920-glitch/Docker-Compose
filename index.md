@@ -17,7 +17,7 @@ Inside the file we have;
 
 **Environmental Variables* that are external settings like passwords passed/supplied to a container at startup so that we don’t hardcode sensitive or changeable details inside the app. This secures our data and also allows for flexibility of the app to run anywhere without rewriting code.
 
-We shall explore Docker compose in the follwoing steps;
+We shall explore Docker compose in the following steps;
 
 ## Create a new workspace
 
@@ -46,7 +46,7 @@ A compose file has a specific standard structure that has the following sections
 
 ## Compose Up! 😃
 
-Our .yaml file has two services that are specified and running our command will launch both containers concurrently. 
+Our .yaml file has two services that are specified and running our command, will launch both containers concurrently. 
 
 Since these two services communicate with each other in the application, Docker Compose automatically creates a default network that allows them to '*talk to each other*'.
 Docker Compose also automatically pulls the required image which I referenced from Docker Hub registry for my usage in the build.
@@ -64,13 +64,13 @@ Voila, Bellissimo! 🥳
 `sudo docker compose ps`
 
 This code enables us to see the containers that are running (website and database) and the ports that are being used. Since the website container is related to port 80, it is the one that displays the webpage.
-It also shows the images that are being used( these were pulled from the registry)
+It also shows the images that are being used( these were pulled from the registry).
 
 ![composeps](composeps.png)
 
 ## Logs
 
-Logs provide real-time records of what is going on in the application. We can either view logs for each service separately or as one log for both services.
+Logs provide real-time records of what is going on in the application. We can either view logs for each service separately or as one list of logs for both services.
 
 `docker compose logs`
 
@@ -92,13 +92,13 @@ Both containers have their own IP addresses, and  when the website needs to comm
 This simplifies application development because Docker manages networking and service discovery for us.
 
 ## Cleanup
-* `sudo docker compose stop` ; to stop both containers, which means they still exist and their details are still retained. We can restart them later if we need to.
+* `sudo docker compose stop` ; to stop both containers, which means they still exist and their details are still retained. We can restart them later if we need to. *Talk about efficiency! 🤓*
 
 * `sudo docker compose ps -a`; to verify the successful stopping of the containers.
 
-* `sudo docker compose down`; to completely remove the containers and the default network. This does not remove the volumes or images.
+* `sudo docker compose down`; to completely remove the containers and the default network. This does not remove the volumes or images. This sets it apart from `docker compose stop`. 
 
-* `ls -la`; to verify that both project files are still in existence.
+* `ls -la`; to list and verify that both project files are still in existence.
 
 ![clean](cleanup.png)
 
